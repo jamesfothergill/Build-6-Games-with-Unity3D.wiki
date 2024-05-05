@@ -8,4 +8,4 @@ Game 4: 3D Maze Ball Game.
 Game 5: 3D Endless Runner Android Game.
 Game 6: 3D Ball Coin Collecting Game.
 
-I completed the games and created working .APK files for android.
+I completed the games which can be easily ported to a desired platform.
