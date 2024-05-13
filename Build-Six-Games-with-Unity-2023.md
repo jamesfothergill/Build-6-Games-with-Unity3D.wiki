@@ -9,3 +9,5 @@ Game 5: 3D Endless Runner Android Game.
 Game 6: 3D Ball Coin Collecting Game.
 
 I completed the games which can be easily ported to a desired platform.
+
+All assets provided by Packt. 
